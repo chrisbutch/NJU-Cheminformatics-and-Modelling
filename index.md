@@ -83,16 +83,48 @@ Integrators, thermostats, periodic boundaries, and explicit solvation.
   [NJU Download](https://box.nju.edu.cn/f/981d27cec0824c85b1ca/)  
 
 ### Class 5 - (Oct 30): Docking II — Screening at Scale and Predicted Structures
-Enrichment, library preparation, pose validation, and fragment-based approaches. Docking into predicted structures, and why a static prediction may not give you the conformer.
+Enrichment, library preparation, pose validation, and fragment-based approaches. Docking into predicted structures, and why a static prediction may not give you the right conformer.
+
+- **Slides**: [View Slides](https://box.nju.edu.cn/f/2058543065e642938408/)
+- **Homework**: [Assignment 5 - Docking Screening](https://www.kaggle.com/code/chrisbutch/nju-cheminformatics-and-modelling-class-5)
+- **Required Reading**: Bender et al., “A practical guide to large-scale docking” (pages 4799-4809, Introduction through “Next steps: selecting analogs”)
+  [Nature.com link](https://www.nature.com/articles/s41596-021-00597-z)   
+  [NJU Download](https://box.nju.edu.cn/f/680008e7c5954bbfba73/)  
 
 ### Class 6 - (Nov 13): Molecular Dynamics II — Running and Analyzing a System
 Trajectory analysis, convergence, and what you can and cannot conclude from a simulation of a given length.
 
+- **Slides**: [View Slides](https://box.nju.edu.cn/f/0337933a55ce4409974f/)
+- **Homework**: [Assignment 6 - Trajectory Analysis](https://www.kaggle.com/code/chrisbutch/nju-cheminformatics-and-modelling-class-6)
+- **Required Reading**: Hollingsworth and Dror, “Molecular Dynamics Simulation for All”
+  [Journal link](https://doi.org/10.1016/j.neuron.2018.08.011)   
+  [NJU Download](https://box.nju.edu.cn/f/0720b1d2a32d469e84dd/)  
+
+- **Suggested Reading**: Grossfield et al., “Best Practices for Quantification of Uncertainty and Sampling Quality in Molecular Simulations”
+  [Journal link](https://livecomsjournal.org/index.php/livecoms/article/view/v1i1e5067)   
+  [NJU Download](https://box.nju.edu.cn/f/a0b9bcd2f4d247eba888/)  
+
 ### Class 7 - (Nov 20): Free Energy Methods
-MM/GBSA through FEP. The bridge from enrichment to ΔG, and what it costs to cross it.
+MM/GBSA through FEP. Going from enrichment to ΔG.
+
+- **Slides**: [View Slides](https://box.nju.edu.cn/f/74f67c0e2e49451183c2/)
+- **Homework**: [Assignment 7 - End-State MM/GBSA and Alchemical RBFE with OpenFE](https://www.kaggle.com/code/chrisbutch/nju-cheminformatics-and-modelling-class-7)
+- **Required Reading**: Mey et al., “Best Practices for Alchemical Free Energy Calculations”
+  [Journal link](https://livecomsjournal.org/index.php/livecoms/article/view/v2i1e18378)   
+  [NJU Download](https://box.nju.edu.cn/f/ff82d2e591ba400195d2/)  
+
+- **Suggested Reading**: York, “Modern Alchemical Free Energy Methods for Drug Discovery Explained”
+  [ACS link](https://pubs.acs.org/doi/10.1021/acsphyschemau.3c00033)   
+  [NJU Download](https://box.nju.edu.cn/f/d02c839a26594d68840c/)  
 
 ### Class 8 - (Nov 27): Electronic Structure, Tight Binding, and ML Potentials
-GFN2-xTB and semi-empirical methods. When you need electrons, how to get them affordably, and where machine-learned potentials are converging with force fields.
+GFN2-xTB and semi-empirical methods. When you need electrons, and how to model them.
+
+- **Slides**: [View Slides](https://box.nju.edu.cn/f/06bc2cc646684cbab98a/)
+- **Homework**: [Assignment 8 - Basic Electronic Calculations](https://www.kaggle.com/code/chrisbutch/nju-cheminformatics-and-modelling-class-8)
+- **Suggested Reading**: Dalton et al., “A Medicinal Chemistry Perspective on FDA-Approved Small Molecule Drugs with a Covalent Mechanism of Action”
+  [ACS link](https://pubs.acs.org/doi/10.1021/acs.jmedchem.4c02661)   
+  [NJU Download](https://box.nju.edu.cn/f/5750eb032ad94ef5bd24/)  
 
 ### Class 9 - (Dec 4): Reactivity and Covalent Inhibitors
 Where classical methods structurally cannot go — bond making and breaking, warhead reactivity, reaction path scouting.
