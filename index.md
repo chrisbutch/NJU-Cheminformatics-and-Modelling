@@ -126,8 +126,14 @@ GFN2-xTB and semi-empirical methods. When you need electrons, and how to model t
   [ACS link](https://pubs.acs.org/doi/10.1021/acs.jmedchem.4c02661)   
   [NJU Download](https://box.nju.edu.cn/f/5750eb032ad94ef5bd24/)  
 
-### Class 9 - (Dec 4): Reactivity and Covalent Inhibitors
-Where classical methods structurally cannot go — bond making and breaking, warhead reactivity, reaction path scouting.
+### Class 9 - (Dec 4): Reaction Paths and Transition States
+Where classical methods structurally cannot go — bond making and breaking, warhead reactivity, reaction path scouting. Nudged elastic band and climbing-image NEB, confirming a saddle point by its single imaginary frequency, and cluster models and QM/MM for a reaction inside a protein.
+
+- **Slides**: [View Slides](https://box.nju.edu.cn/f/46153e1c6f5e4783b74e/)
+- **Homework**: [Assignment 9 - NEB Path for a Covalent Inhibitor](https://www.kaggle.com/code/chrisbutch/nju-cheminformatics-and-modelling-class-9)
+- **Suggested Reading**: Dos Santos et al., “Assessment of Reversibility for Covalent Cysteine Protease Inhibitors Using Quantum Mechanics/Molecular Mechanics Free Energy Surfaces”
+  [ACS link](https://pubs.acs.org/doi/10.1021/acs.jcim.2c00466)   
+  [NJU Download](https://box.nju.edu.cn/f/5a33576289504d40b126/)
 
 ### Class 10 - (Dec 11): **Exam**
 In class.
